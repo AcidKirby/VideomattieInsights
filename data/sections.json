@@ -1,0 +1,68 @@
+
+[
+    {
+        "id": "introduction",
+        "title": "Introductie",
+        "duration": 18
+    },
+    {
+        "id": "executive-summary",
+        "title": "Executive summary",
+        "duration": 40
+    },
+    {
+        "id": "research-context",
+        "title": "Onderzoekscontext",
+        "duration": 40
+    },
+    {
+        "id": "target-audience",
+        "title": "Doelgroepen",
+        "duration": 40
+    },
+    {
+        "id": "current-situation",
+        "title": "Huidige situatie",
+        "duration": 40
+    },
+    {
+        "id": "research-insights",
+        "title": "Research insights",
+        "duration": 40
+    },
+    {
+        "id": "opportunities",
+        "title": "Kansen",
+        "duration": 40
+    },
+    {
+        "id": "risks",
+        "title": "Risico’s & ELSA",
+        "duration": 40
+    },
+    {
+        "id": "recommendations",
+        "title": "Adviesregister",
+        "duration": 40
+    },
+    {
+        "id": "design-improvements",
+        "title": "Ontwerpverbeteringen",
+        "duration": 40
+    },
+    {
+        "id": "validation",
+        "title": "Validatie",
+        "duration": 40
+    },
+    {
+        "id": "roadmap",
+        "title": "Roadmap",
+        "duration": 40
+    },
+    {
+        "id": "research-basis",
+        "title": "Onderzoeksbasis",
+        "duration": 40
+    }
+]

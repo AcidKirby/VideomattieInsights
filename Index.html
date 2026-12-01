@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101012">
+
+    <title>Videomattie — Insights</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/storytelling.css">
+    <link rel="stylesheet" href="css/presentation.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/charts.css">
+    <link rel="stylesheet" href="css/product-development.css">
+    <link rel="stylesheet" href="css/logo-branding.css">
+</head>
+
+<body>
+    <a class="skip" href="#content">Naar inhoud</a>
+
+    <header class="topbar">
+        <a class="brand" href="#introduction">
+            <span class="brand-symbol"></span>
+
+            <div class="brand-wordmark">
+                VIDEOMATTIE<span>.</span>
+                <small>INSIGHTS</small>
+            </div>
+        </a>
+
+        <div class="edition">
+            <span class="live-dot"></span>
+            Research edition 01
+        </div>
+
+        <div class="header-actions">
+            <button id="menu"
+                    class="secondary"
+                    aria-expanded="false"
+                    aria-controls="sidebar">
+                Index
+            </button>
+
+            <button id="mode" class="secondary">
+                Presentation mode
+            </button>
+        </div>
+    </header>
+
+    <div class="shell">
+        <aside id="sidebar">
+            <div class="sidebar-heading">
+                <span>RESEARCH INDEX</span>
+                <span>01 — 13</span>
+            </div>
+
+            <nav id="nav" aria-label="Onderdelen"></nav>
+
+            <div class="sidebar-bottom">
+                <span class="live-dot"></span>
+
+                <div>
+                    <strong>Hokus Fokus</strong>
+                    <small>Research & Strategy</small>
+                </div>
+            </div>
+        </aside>
+
+        <main id="content"
+              aria-live="off"
+              tabindex="-1">
+        </main>
+    </div>
+
+    <footer>
+        <div class="progress"
+             role="progressbar"
+             aria-label="Presentatievoortgang"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0">
+            <div id="progress"></div>
+        </div>
+
+        <div class="footer-inner">
+            <div class="footer-label">
+                VIDEOMATTIE / INSIGHTS
+            </div>
+
+            <div class="controls">
+                <button id="prev"
+                        class="icon-button secondary"
+                        aria-label="Vorige sectie">
+                    ←
+                </button>
+
+                <span id="counter">01 / 13</span>
+
+                <button id="next"
+                        class="icon-button secondary"
+                        aria-label="Volgende sectie">
+                    →
+                </button>
+
+                <span class="control-divider"></span>
+
+                <button id="play" class="secondary">
+                    Afspelen
+                </button>
+
+                <button id="fullscreen" class="secondary">
+                    Volledig scherm
+                </button>
+            </div>
+
+            <span id="announcement"
+                  class="sr"
+                  role="status"></span>
+        </div>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

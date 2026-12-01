@@ -1,0 +1,473 @@
+
+.chart-container {
+    width: 100%;
+    min-width: 0;
+    margin: 20px 0;
+}
+
+.chart-caption {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 18px 0 0;
+}
+
+.chart-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 20px;
+}
+
+.donut-layout {
+    display: grid;
+    grid-template-columns: minmax(150px, 240px) minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    width: 100%;
+    margin: 18px 0;
+}
+
+.donut-layout.centered {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+}
+
+.donut-chart {
+    position: relative;
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    flex-shrink: 0;
+}
+
+.donut-chart svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    transform: rotate(-90deg);
+}
+
+.donut-track {
+    fill: none;
+    stroke: var(--chart-track);
+    stroke-width: 13;
+}
+
+.donut-progress {
+    fill: none;
+    stroke: var(--chart-red);
+    stroke-width: 13;
+    stroke-linecap: round;
+    animation: donut-draw 1.2s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.donut-center {
+    position: absolute;
+    inset: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+.donut-center strong {
+    display: block;
+    color: var(--color-text-primary);
+    font-size: clamp(32px, 3.3vw, 53px);
+    line-height: 1;
+    letter-spacing: -.065em;
+    font-variant-numeric: tabular-nums;
+}
+
+.donut-center span {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.donut-description h3 {
+    font-size: clamp(20px, 2vw, 28px);
+    margin-bottom: 10px;
+}
+
+.donut-description p {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.donut-legend {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    font-size: 14px;
+}
+
+.legend-color {
+    display: block;
+    width: 11px;
+    height: 11px;
+    border-radius: 2px;
+    flex-shrink: 0;
+    margin-top: 6px;
+}
+
+.legend-label {
+    flex: 1;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+.legend-value {
+    color: var(--color-text-primary);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+
+.distribution-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.distribution-layout .donut-chart {
+    max-width: 230px;
+}
+
+.distribution-layout .donut-legend {
+    margin: 0;
+}
+
+.donut-segment {
+    fill: none;
+    stroke-width: 19;
+    animation: segment-enter .65s ease both;
+}
+
+.chart-bars {
+    display: grid;
+    gap: 20px;
+    margin: 24px 0 12px;
+}
+
+.chart-bar-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 9px;
+    font-size: 15px;
+    color: var(--color-text-secondary);
+}
+
+.chart-bar-label strong {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+}
+
+.chart-bar-track {
+    height: 12px;
+    background: var(--chart-track);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.chart-bar-fill {
+    height: 100%;
+    background: var(--chart-red);
+    border-radius: 3px;
+    transform-origin: left center;
+    animation: chart-grow .85s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.chart-bar-item:nth-child(even) .chart-bar-fill {
+    background: var(--chart-red-dark);
+}
+
+.chart-scale {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--color-text-muted);
+    margin-top: 10px;
+    font-variant-numeric: tabular-nums;
+}
+
+.stacked-chart {
+    margin: 25px 0;
+}
+
+.stacked-track {
+    display: flex;
+    gap: 3px;
+    height: 24px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--chart-track);
+}
+
+.stacked-segment {
+    height: 100%;
+    animation: segment-enter .6s ease both;
+}
+
+.rating-display {
+    display: grid;
+    gap: 14px;
+    padding: 12px 0;
+}
+
+.rating-value {
+    font-size: clamp(40px, 5vw, 66px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.06em;
+    color: var(--color-text-primary);
+}
+
+.rating-value small {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--color-text-muted);
+}
+
+.rating-track {
+    position: relative;
+    height: 12px;
+    background: var(--chart-track);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.rating-fill {
+    height: 100%;
+    background: var(--chart-red);
+    transform-origin: left;
+    animation: chart-grow .9s ease both;
+}
+
+.rating-scale {
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+.insight-visual {
+    padding: clamp(18px, 2.5vw, 30px);
+}
+
+.insight-visual .donut-chart {
+    max-width: 210px;
+}
+
+.insight-visual .chart-container {
+    margin: 0;
+}
+
+.insight-visual .chart-caption {
+    margin-bottom: 0;
+}
+
+.summary-highlight {
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-highlight .donut-chart {
+    max-width: 210px;
+}
+
+.summary-highlight .donut-layout {
+    margin: 22px 0;
+}
+
+.summary-highlight button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.summary-stat-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    padding: 1px;
+    margin: 28px 0;
+    border-radius: var(--radius);
+    background: var(--color-border);
+    overflow: hidden;
+}
+
+.summary-stat {
+    padding: 24px;
+    background: var(--color-surface);
+}
+
+.summary-stat strong {
+    display: block;
+    margin: 8px 0;
+    font-size: clamp(28px, 3.5vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -.06em;
+}
+
+.summary-stat span {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+}
+
+.summary-stat .micro {
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+
+.audience-stat {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.audience-stat:last-child {
+    border-bottom: 0;
+}
+
+.audience-stat strong {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.audience-stat p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.chart-question {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 25px;
+    align-items: center;
+}
+
+.chart-question-symbol {
+    display: grid;
+    place-items: center;
+    width: 85px;
+    height: 85px;
+    border: 1px solid var(--color-border);
+    color: var(--color-accent-hover);
+    font-size: 48px;
+    font-weight: 700;
+    background: var(--color-accent-soft);
+    border-radius: 50%;
+}
+
+.chart-question h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.chart-question p {
+    margin: 0;
+    font-size: 15px;
+}
+
+@keyframes donut-draw {
+    from {
+        stroke-dasharray: 0 100;
+    }
+
+    to {
+        stroke-dasharray: var(--donut-value) 100;
+    }
+}
+
+@keyframes segment-enter {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 1200px) {
+    .donut-layout {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .donut-description {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1500px) {
+    .distribution-layout {
+        grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .summary-stat-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-stat {
+        padding: 18px;
+    }
+
+    .donut-chart {
+        max-width: 190px;
+    }
+
+    .donut-center strong {
+        font-size: 38px;
+    }
+
+    .donut-center span {
+        font-size: 13px;
+    }
+
+    .chart-bar-label {
+        font-size: 14px;
+    }
+
+    .chart-question {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .chart-question-symbol {
+        width: 60px;
+        height: 60px;
+        font-size: 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .donut-progress,
+    .donut-segment,
+    .chart-bar-fill,
+    .stacked-segment,
+    .rating-fill {
+        animation: none !important;
+    }
+}

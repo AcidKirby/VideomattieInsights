@@ -1,0 +1,41 @@
+
+:root {
+    --color-background: #101012;
+    --color-surface: #19191d;
+    --color-surface-elevated: #222226;
+
+    --color-accent: #d6323b;
+    --color-accent-hover: #ff626b;
+    --color-accent-soft: #321c20;
+
+    --color-text-primary: #f5f4f1;
+    --color-text-secondary: #c5c5ce;
+    --color-text-muted: #a7a7b2;
+
+    --color-border: #34343b;
+    --color-success: #83c7a6;
+    --color-warning: #e5b775;
+
+    --chart-red: #ff626b;
+    --chart-red-dark: #b52e42;
+    --chart-pink: #e6a1a7;
+    --chart-neutral: #81818e;
+    --chart-track: #34343b;
+
+    --font: Arial, Helvetica, sans-serif;
+    --font-display: "Arial Narrow", Arial, Helvetica, sans-serif;
+    --font-mono: "Arial Narrow", Arial, Helvetica, sans-serif;
+
+    --font-size-xs: 13px;
+    --font-size-sm: 14px;
+    --font-size-base: 16px;
+    --font-size-md: 18px;
+    --font-size-lg: 20px;
+
+    --header-height: 80px;
+    --footer-height: 70px;
+    --sidebar-width: 290px;
+
+    --radius: 6px;
+    --transition: 240ms cubic-bezier(.2,.8,.2,1);
+}

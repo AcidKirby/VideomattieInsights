@@ -1,0 +1,84 @@
+
+body.presentation .shell {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+body.presentation aside:not(.open) {
+    display: none;
+}
+
+body.presentation #menu {
+    display: inline-block;
+}
+
+body.presentation aside.open {
+    position: static;
+    height: auto;
+    max-height: 45vh;
+    border-bottom: 1px solid var(--color-border);
+}
+
+body.presentation main {
+    max-width: 1500px;
+    min-height: calc(
+        100vh - var(--header-height) - var(--footer-height)
+    );
+    display: flex;
+    align-items: center;
+    padding: clamp(30px, 5vw, 85px);
+}
+
+body.presentation .scene {
+    width: 100%;
+}
+
+body.presentation h1 {
+    font-size: clamp(48px, 7vw, 110px);
+}
+
+body.presentation .hero h1 {
+    font-size: clamp(70px, 12vw, 170px);
+}
+
+body.presentation .hero {
+    min-height: 65vh;
+}
+
+body.presentation .metric strong {
+    font-size: clamp(42px, 5vw, 80px);
+}
+
+body.presentation .lead {
+    font-size: clamp(18px, 1.8vw, 26px);
+}
+
+body.presentation .insight-card {
+    margin-bottom: 12px;
+}
+
+body.presentation .footer-label {
+    display: none;
+}
+
+body.presentation .footer-inner {
+    justify-content: center;
+}
+
+body.presentation .controls {
+    gap: 15px;
+}
+
+@media (max-width: 800px) {
+    body.presentation main {
+        align-items: flex-start;
+        padding: 30px 20px;
+    }
+
+    body.presentation .hero h1 {
+        font-size: clamp(50px, 12vw, 90px);
+    }
+
+    body.presentation .controls {
+        gap: 6px;
+    }
+}

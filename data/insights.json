@@ -1,0 +1,101 @@
+
+[
+    {
+        "id": "I01",
+        "theme": "Vindbaarheid",
+        "title": "Informatie raakt uit beeld",
+        "finding": "6 van 8 ervaren problemen met vindbaarheid of structuur.",
+        "meaning": "De bestaande kenniswaarde kan verloren gaan wanneer informatie moeilijk terug te vinden is.",
+        "action": "Test zoeken, categoriseren en terugvinden van berichten.",
+        "source": "§5.4; §2.4",
+        "bars": [
+            ["Specifieke informatie lastig terug te vinden", 5],
+            ["Berichten raken ondergesneeuwd", 4],
+            ["Weinig overzicht", 4],
+            ["Geen problemen", 2]
+        ],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I02",
+        "theme": "Kennisdeling",
+        "title": "Meelezen is ook waarde",
+        "finding": "6 van 8 lezen voornamelijk berichten; 5 delen kennis en ervaringen.",
+        "meaning": "Zichtbare activiteit is niet de enige maat voor gebruikerswaarde.",
+        "action": "Onderzoek ook stille gebruikers en behoud snelle kennisuitwisseling.",
+        "source": "§5.3; §2.1",
+        "bars": [
+            ["Voornamelijk lezen", 6],
+            ["Kennis en ervaringen delen", 5],
+            ["Kennisuitwisseling als gebruiksdoel", 5]
+        ],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I03",
+        "theme": "Samenwerking",
+        "title": "Van kennis naar professioneel contact",
+        "finding": "6 van 8 noemen samenwerking als gewenst onderwerp.",
+        "meaning": "Samenwerking en werk zijn mogelijke richtingen voor extra gebruikerswaarde.",
+        "action": "Onderzoek concrete samenwerkings- en opdrachtreizen.",
+        "source": "§5.4",
+        "bars": [
+            ["Samenwerking", 6],
+            ["Ondernemerschap", 4],
+            ["Opdrachten en vacatures", 4],
+            ["Tarieven en onderhandelingen", 3]
+        ],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I04",
+        "theme": "Adoptie",
+        "title": "Een bestaande community is geen garantie",
+        "finding": "4 van 8 zouden de groep niet of nauwelijks missen. Alle drie stakeholders zien overstap als uitdaging.",
+        "meaning": "De zelfstandige omgeving moet aantoonbare meerwaarde bieden.",
+        "action": "Interview actieve en minder actieve leden over overstapdrempels.",
+        "source": "§5.5; §6.4; §2.3",
+        "bars": [],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I05",
+        "theme": "Productstrategie",
+        "title": "Meer tools betekent niet automatisch meer waarde",
+        "finding": "De testversie bevat professionele tools; de enquête bevestigt nog niet welke tools gewenst zijn.",
+        "meaning": "De balans tussen sociale feed en doelgerichte tools blijft open.",
+        "action": "Vergelijk concrete taken en concepten met gebruikers.",
+        "source": "§4; §6.2–6.4; §2.2",
+        "bars": [],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I06",
+        "theme": "Verdienmodel",
+        "title": "Betaalbereidheid is nog onbekend",
+        "finding": "De enquête bevat geen vraag over betaalbereidheid.",
+        "meaning": "Een betaald lidmaatschap is nog niet onderbouwd; financiële toegankelijkheid verdient aandacht.",
+        "action": "Onderzoek waarde, voorwaarden en financiële drempels per doelgroep.",
+        "source": "§5.6; §7; §8",
+        "bars": [],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    },
+    {
+        "id": "I07",
+        "theme": "Berichtkwaliteit",
+        "title": "Relevantie vraagt om structuur",
+        "finding": "Open antwoorden noemen onvolledige opdrachtoproepen, ongewenste verzoeken en ongepaste reacties.",
+        "meaning": "Moderatie en kwaliteit kunnen de bruikbaarheid beïnvloeden.",
+        "action": "Bespreek beheerbehoeften en test duidelijke opdrachtvelden.",
+        "source": "§5.4; §3",
+        "bars": [],
+        "status": "Voorlopig inzicht",
+        "limitation": "Verkennend onderzoek: enquête n=8, vooral ervaren actieve leden; stakeholderperspectief n=3 waar van toepassing."
+    }
+]

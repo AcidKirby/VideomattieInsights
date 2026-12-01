@@ -1,0 +1,19 @@
+{
+    "surveyN": 8,
+    "stakeholderN": 3,
+    "community": "22.000+",
+    "rating": 5.9,
+    "ratingRange": "4–8",
+    "profiles": [
+        ["Eigenaar productiebedrijf", 4],
+        ["Freelancer", 2],
+        ["Student / starter", 1],
+        ["Hobbyist", 1]
+    ],
+    "experience": 6,
+    "frequent": 6,
+    "longMembership": 4,
+    "workSuccess": 3,
+    "workNoSuccess": 3,
+    "workNotUsed": 2
+}
